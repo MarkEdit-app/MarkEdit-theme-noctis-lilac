@@ -1,6 +1,6 @@
 {
   "name": "markedit-theme-noctis-lilac",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Noctis Lilac theme for MarkEdit.",
   "scripts": {
     "build": "vite build",
